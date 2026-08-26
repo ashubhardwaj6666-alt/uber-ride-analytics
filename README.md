@@ -5,7 +5,7 @@ lost, when demand peaks, what drives revenue, and which pickup zones need more d
 supply — to turn raw booking data into operational recommendations.
 
 
-![Dashboard overview](screenshots/Home.png)
+![Dashboard overview](screenshots/Overview.png)
 
 ---
 
