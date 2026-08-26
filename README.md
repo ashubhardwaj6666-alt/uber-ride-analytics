@@ -47,9 +47,9 @@ statuses.
 
 ## Tools used
 
-- **SQL** — 14 aggregation and business-question queries (`sql/uber_analysis.sql`)
+- **SQL** — 14 aggregation and business-question queries (`sql/SQL Query.sql`)
 - **Python** (pandas, matplotlib) — exploratory analysis and charts (`python/eda_analysis.ipynb`)
-- **Power BI** — interactive dashboard *(add "Tableau" instead if that's what you built)*
+- **Power BI** — interactive dashboard
 - **GitHub** — version control and portfolio hosting
 
 ## Repo structure
