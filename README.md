@@ -4,8 +4,11 @@ Analysis of 100,000 Uber ride bookings across Bangalore to find where rides are 
 lost, when demand peaks, what drives revenue, and which pickup zones need more driver
 supply — to turn raw booking data into operational recommendations.
 
-
 ![Dashboard overview](screenshots/Overview.png)
+
+*3 more dashboard pages (Cancellations & Risk, Revenue & Quality, Home) are in
+`screenshots/`, and the full interactive report is in `Uber_analysis_dashboard.pbix`
+(open with Power BI Desktop, free).*
 
 ---
 
@@ -59,13 +62,13 @@ uber-ride-analytics/
 ├── data/
 │   └── Uber_Data.csv
 ├── sql/
-│   └── SQL Query.sql        # 14 queries: completion, cancellations, timing, revenue, ratings, customers
+│   └── SQL Query.sql          # 14 queries: completion, cancellations, timing, revenue, ratings, customers
 ├── python/
-│   └── eda_analysis.ipynb   # exploratory analysis + charts
-├── screenshots/             #Screenshots png
-├── charts/                  # exported PNGs used in this README
-├── .pbix                  
-├── README.md
+│   └── eda_analysis.ipynb     # exploratory analysis + charts
+├── charts/                    # 10 exported PNGs from the notebook, referenced below
+├── screenshots/                # 4 Power BI dashboard pages
+├── Uber_analysis_dashboard.pbix
+└── README.md
 ```
 
 ## Key insights
@@ -79,6 +82,18 @@ uber-ride-analytics/
 7. **Mini and Auto drive the most total revenue** (₹6.92M and ₹6.68M respectively) simply on completed-ride volume, even though average fare per ride is nearly flat across vehicle types (₹483–₹490).
 8. **Ratings don't vary meaningfully by vehicle type** — driver ratings sit at 4.57–4.58 and customer ratings at 4.37–4.39 across all seven categories, suggesting service quality is consistent platform-wide rather than vehicle-dependent.
 9. **94.5% of customers only booked once** in this one-month window (max 4 rides per customer) — repeat-customer completion/cancellation comparisons in this analysis are directional, not statistically robust, and shouldn't be over-cited.
+
+## Charts
+
+*Full-resolution versions of all 10 charts are in `charts/`; generated from `python/eda_analysis.ipynb`.*
+
+| | |
+|---|---|
+| ![Booking outcomes](charts/01_booking_outcomes.png) **Booking outcomes** — supports #1, #2 | ![Completion rate by vehicle type](charts/02_completion_by_vehicle.png) **Completion rate by vehicle type** — supports #3 |
+| ![Customer cancellation reasons](charts/03_cancellation_reasons.png) **Customer cancellation reasons** — supports #4 | ![Top risk pickup locations](charts/06_top_risk_locations.png) **Top risk pickup locations** — supports #5 |
+| ![Bookings by hour](charts/04_bookings_by_hour.png) **Bookings by hour** — supports #6 | ![Completion rate by hour](charts/04b_completion_by_hour.png) **Completion rate by hour** — supports #6 |
+| ![Revenue by vehicle type](charts/05_revenue_by_vehicle.png) **Revenue by vehicle type** — supports #7 | ![Avg fare by vehicle type](charts/05b_avg_fare_by_vehicle.png) **Avg fare by vehicle type** — supports #7 |
+| ![Driver rating by vehicle type](charts/07_driver_rating_by_vehicle.png) **Driver rating by vehicle type** — supports #8 | ![Customer rating by vehicle type](charts/07b_customer_rating_by_vehicle.png) **Customer rating by vehicle type** — supports #8 |
 
 ## Recommendations
 
@@ -98,3 +113,4 @@ uber-ride-analytics/
 1. Load `data/Uber_Data.csv` into a MySQL-compatible database as a table named `rides`.
 2. Run `sql/SQL Query.sql` for the aggregate business-question queries.
 3. Open `python/eda_analysis.ipynb` in Jupyter/VS Code to reproduce the charts.
+4. Open `Uber_analysis_dashboard.pbix` in Power BI Desktop (free download) to explore the interactive dashboard, or browse static pages in `screenshots/`.
