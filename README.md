@@ -2,11 +2,10 @@
 
 Analysis of 100,000 Uber ride bookings across Bangalore to find where rides are being
 lost, when demand peaks, what drives revenue, and which pickup zones need more driver
-supply — with the goal of turning raw booking data into operational recommendations.
+supply — to turn raw booking data into operational recommendations.
 
-**Live dashboard:** _add your Power BI / Tableau Public link here once published — Phase 4 of `BUILD_GUIDE.md`_
 
-_Once built, add a screenshot here with:_ `![Dashboard overview](charts/dashboard_overview.png)`
+![Dashboard overview](screenshots/Home.png)
 
 ---
 
