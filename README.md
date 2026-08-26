@@ -33,7 +33,7 @@ an interactive dashboard.
 |---|---|
 | `Booking Status` | Success, Cancelled by Customer, Cancelled by Driver, No Driver Found, Incomplete |
 | `Avg VTAT` | Vehicle time to arrival (mins) — **only populated for Success rows** |
-| `Avg CTAT` | Customer time to arrival / trip duration (mins) — **only populated for Success rows** |
+| `Avg CTAT` | Customer time to arrival/trip duration (mins) — **only populated for Success rows** |
 | `Booking Value` | Fare in ₹ — **only populated for Success rows** |
 | `Ride Distance` | Trip distance in km — **only populated for Success rows** |
 | `Reason for cancelling by Customer` | Populated only when a customer cancelled |
@@ -59,13 +59,13 @@ uber-ride-analytics/
 ├── data/
 │   └── Uber_Data.csv
 ├── sql/
-│   └── uber_analysis.sql        # 14 queries: completion, cancellations, timing, revenue, ratings, customers
+│   └── SQL Query.sql        # 14 queries: completion, cancellations, timing, revenue, ratings, customers
 ├── python/
-│   └── eda_analysis.ipynb       # exploratory analysis + charts
-├── charts/                      # exported PNGs used in this README
-├── dashboard/                   # add your .pbix / .twbx file here
+│   └── eda_analysis.ipynb   # exploratory analysis + charts
+├── screenshots/             #Screenshots png
+├── charts/                  # exported PNGs used in this README
+├── .pbix                  
 ├── README.md
-└── BUILD_GUIDE.md               # step-by-step build log (not required reading for reviewers)
 ```
 
 ## Key insights
@@ -96,6 +96,5 @@ uber-ride-analytics/
 ## How to reproduce
 
 1. Load `data/Uber_Data.csv` into a MySQL-compatible database as a table named `rides`.
-2. Run `sql/uber_analysis.sql` for the aggregate business-question queries.
+2. Run `sql/SQL Query.sql` for the aggregate business-question queries.
 3. Open `python/eda_analysis.ipynb` in Jupyter/VS Code to reproduce the charts.
-4. See `BUILD_GUIDE.md` for how the dashboard was built.
